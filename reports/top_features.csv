@@ -1,0 +1,16 @@
+,mean_abs_shap
+Contract_Month-to-month,0.4849
+tenure,0.4201
+InternetService_Fiber optic,0.2767
+OnlineSecurity_No,0.2344
+Contract_Two year,0.2181
+TechSupport_No,0.168
+PaymentMethod_Electronic check,0.1601
+avg_monthly_spend,0.1166
+MonthlyCharges,0.0962
+MultipleLines_No,0.0903
+PaperlessBilling_No,0.086
+TotalCharges,0.0829
+StreamingMovies_Yes,0.0763
+charge_increase,0.072
+StreamingTV_Yes,0.0617
