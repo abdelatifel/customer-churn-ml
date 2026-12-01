@@ -1,5 +1,7 @@
 # Customer Churn Prediction
 
+[![tests](https://github.com/abdelatifel/customer-churn-ml/actions/workflows/tests.yml/badge.svg)](https://github.com/abdelatifel/customer-churn-ml/actions/workflows/tests.yml)
+
 Which customers of a telecom company are about to cancel their contract? I used the public IBM Telco dataset (7,043 customers, about 26.5% of them left) to find out, and to see how much a fancy model actually helps compared to a simple one.
 
 Short answer: not much. The interesting part turned out to be *why* people leave, not which algorithm wins.
